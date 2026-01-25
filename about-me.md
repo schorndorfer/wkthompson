@@ -1,5 +1,5 @@
 # About Me
-<!-- **Highland Park, IL** · **(312) 259-1808** · **will.k.t@gmail.com** ·  -->
+
 **[LinkedIn](https://www.linkedin.com/in/willkthompson/)** · **[Google Scholar](https://scholar.google.com/citations?hl=en&user=hrzhMRwAAAAJ&view_op=list_works&sortby=pubdate)** · **[Patents](https://patents.google.com/?inventor=William+K.+Thompson&assignee=Motorola&oq=William+K.+Thompson+Motorola)**
 
 ---
@@ -11,8 +11,9 @@ Computational linguist and applied research engineer bridging academic research 
 
 ### Technical Skills
 - **Languages:** Python, Java, C++, SQL, Bash  
+- **Frameworks & Libraries:** PyTorch, HuggingFace, spaCy, Apache Spark, Numpy, Pandas, Polars, Scikit-learn
 - **Cloud & Infrastructure:** AWS, GCP, HPC, Linux clusters, Docker  
-- **Data Science & AI:** NLP, LLMs, machine-learning pipelines, data engineering  
+- **Data Science & AI:** NLP, LLMs, Knowledge Graphs, machine-learning pipelines, data engineering  
 - **Methodologies:** software design, agile development, infrastructure as code (IaC)
 
 ---
@@ -24,6 +25,7 @@ Computational linguist and applied research engineer bridging academic research 
 - Lead a team of Ph.D.-level AI researchers building clinical NLP solutions with generative AI; set technical direction, research roadmap, and delivery milestones
 - Contribute hands-on: prototype and productionize LLM/RAG pipelines (ingestion → chunking → embeddings → **hybrid retrieval** → grounded generation)
 - Establish an internal evaluation platform to measure and track performance across multiple benchmarks
+- Leverage internal Knowledge Graphs to enhance model grounding and factuality
 - Partner with Product and MLOps to improve serving performance and observability, reducing latency and cost while maintaining accuracy
 
 **Northwestern University — Kellogg School of Management** · Evanston, IL  
