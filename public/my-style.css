@@ -27,3 +27,10 @@ img:hover {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+.hero img {
+  width: 100%;
+  height: auto;
+  padding: 0;
+  border: 0;
+}
