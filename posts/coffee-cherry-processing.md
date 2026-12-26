@@ -21,3 +21,5 @@ Coffee is the seed of a fruit. Every processing method strips away the layers ar
 | Anaerobic | Varies; it is an added sealed-tank stage | Intense, spiced, tropical |
 
 The explainer covers each method step by step: why producers use it, what can go wrong, and where 100 kg of cherries goes on the way to 20 kg of green coffee. Its sources are listed at the end.
+
+Next in the series: [How a green bean becomes a roasted bean](./coffee-roasting.md) and [How a roasted bean becomes a cup of coffee](./making-coffee.md).
