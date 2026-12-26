@@ -10,6 +10,6 @@
 In linguistics, common ground is what the people in a conversation take themselves to share.
 
 ## Introduction
-This site is my attempt to keep track and provide structure to my thoughts on various topics related to computational linguistics. It is a work in progress and will be updated as I learn more.
+This site is my attempt to keep track of, and give some structure to, my thoughts on various topics related to computational linguistics. It is a work in progress and will be updated as I learn more.
 
 There is more about me on the [About page](./about-me.md).
