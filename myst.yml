@@ -19,11 +19,10 @@ project:
     # Drafts, not published until they are listed here:
     #   ellipsis.md, lean-math.md, entity-linking.md, information-extraction.md,
     #   information-extraction/{radextract,evaluation,text-chunking,fine-tuning,
-    #   deployment,vector-stores}.md
+    #   deployment,vector-stores,prompt-optimization}.md
     - title: Clinical Information Extraction
       children:
         - file: information-extraction/radgraph.md
-        - file: information-extraction/prompt-optimization.md
         - file: information-extraction/knowledge-graphs.md
         - file: information-extraction/entity-linking.md
 
