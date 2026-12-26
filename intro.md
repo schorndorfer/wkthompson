@@ -5,6 +5,9 @@
 :class: hero
 :align: center
 :alt: A person and a robot face each other in profile; the space between them forms a cup of coffee
+:enumerated: false
+
+Drawn by [Claude](https://claude.ai) (Anthropic), from an idea and a reference image provided by Will Thompson.
 :::
 
 In linguistics, common ground is what the people in a conversation take themselves to share.

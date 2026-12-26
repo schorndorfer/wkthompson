@@ -1,6 +1,7 @@
 ---
 title: How a green bean becomes a roasted bean
 date: 2026-12-26
+authors: Claude (Anthropic)
 description: An illustrated guide to roasting, from the first steam to second crack, with a bean you can roast yourself.
 ---
 
@@ -21,3 +22,7 @@ A green coffee bean is dense, grassy and nearly impossible to drink. Ten to fift
 The explainer lets you drag a slider to roast a bean, and it covers drum and hot-air roasters, the chemistry, how much weight the beans lose, and why fresh coffee needs a few days of rest. Its sources are listed at the end.
 
 This follows [How a coffee cherry becomes a green bean](./coffee-cherry-processing.md). Next: [How a roasted bean becomes a cup of coffee](./making-coffee.md).
+
+---
+
+*Researched, written and illustrated by [Claude](https://claude.ai), an AI model made by Anthropic, at the request of Will Thompson, who chose the topic and published it.*

@@ -2,7 +2,7 @@
 """MyST plugin: a `blog-posts` directive that lists posts/*.md, newest first.
 
 Each post needs `title` and `date: YYYY-MM-DD` in its frontmatter;
-`description` is optional. Standard library only.
+`description` and `authors` (one name, on the same line) are optional. Standard library only.
 
 After `myst build --html`, run `python3 plugins/blog.py --feed _build/html`
 to write the RSS feed (feed.xml) into the built site.
@@ -18,8 +18,9 @@ from pathlib import Path
 POSTS = Path(__file__).resolve().parent.parent / "posts"
 SITE = "https://wkthompson.com"
 FEED_TITLE = "Common Ground"
-FEED_DESCRIPTION = "Blog posts by Will Thompson"
+FEED_DESCRIPTION = "Posts from Will Thompson's site"
 ATOM = "http://www.w3.org/2005/Atom"
+DC = "http://purl.org/dc/elements/1.1/"
 SPEC = {
     "name": "Blog",
     "directives": [{"name": "blog-posts", "doc": "List blog posts, newest first."}],
@@ -43,9 +44,12 @@ def text(value):
 
 def card(path, meta):
     day = meta["date"]
+    byline = f"{day:%B} {day.day}, {day.year}"
+    if "authors" in meta:
+        byline += f" · by {meta['authors']}"
     children = [
         {"type": "cardTitle", "children": [text(meta["title"])]},
-        {"type": "paragraph", "children": [text(f"{day:%B} {day.day}, {day.year}")]},
+        {"type": "paragraph", "children": [text(byline)]},
     ]
     if "description" in meta:
         children.append({"type": "paragraph", "children": [text(meta["description"])]})
@@ -67,6 +71,7 @@ def write_feed(html_dir):
     slugs = {page["location"]: page["slug"] for page in pages if page.get("location")}
 
     ET.register_namespace("atom", ATOM)
+    ET.register_namespace("dc", DC)
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
     for tag, value in [
@@ -91,6 +96,8 @@ def write_feed(html_dir):
         ET.SubElement(item, "link").text = url
         ET.SubElement(item, "guid").text = url
         ET.SubElement(item, "pubDate").text = format_datetime(published)
+        if "authors" in meta:
+            ET.SubElement(item, f"{{{DC}}}creator").text = meta["authors"]
         if "description" in meta:
             ET.SubElement(item, "description").text = meta["description"]
     ET.indent(rss)
