@@ -9,7 +9,7 @@ A green coffee bean is dense, grassy and nearly impossible to drink. Ten to fift
 
 **[Open the illustrated explainer →](https://wkthompson.com/explainers/coffee-roasting/)**
 
-```{image} ../images/coffee-roasting.png
+```{image} ../../images/coffee-roasting.png
 :alt: A brown coffee bean cracking open against an orange background
 ```
 

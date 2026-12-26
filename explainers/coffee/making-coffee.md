@@ -9,7 +9,7 @@ Brewing is dissolving. A good cup takes only about a fifth of the coffee's weigh
 
 **[Open the illustrated explainer →](https://wkthompson.com/explainers/making-coffee/)**
 
-```{image} ../images/making-coffee.png
+```{image} ../../images/making-coffee.png
 :alt: Cutaway of a pour-over brewer with water, paper filter, grounds and brewed coffee
 ```
 

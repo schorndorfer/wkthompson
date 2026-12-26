@@ -18,7 +18,7 @@ from pathlib import Path
 POSTS = Path(__file__).resolve().parent.parent / "posts"
 SITE = "https://wkthompson.com"
 FEED_TITLE = "Common Ground"
-FEED_DESCRIPTION = "Posts from Will Thompson's site"
+FEED_DESCRIPTION = "Blog posts by Will Thompson"
 ATOM = "http://www.w3.org/2005/Atom"
 DC = "http://purl.org/dc/elements/1.1/"
 SPEC = {
