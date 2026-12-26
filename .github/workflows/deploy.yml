@@ -40,6 +40,8 @@ jobs:
         run: myst build --html
       - name: Add standalone pages
         run: cp -r static/. _build/html/
+      - name: Write RSS feed
+        run: python3 plugins/blog.py --feed _build/html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

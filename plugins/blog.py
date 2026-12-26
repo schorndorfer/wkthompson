@@ -3,14 +3,23 @@
 
 Each post needs `title` and `date: YYYY-MM-DD` in its frontmatter;
 `description` is optional. Standard library only.
+
+After `myst build --html`, run `python3 plugins/blog.py --feed _build/html`
+to write the RSS feed (feed.xml) into the built site.
 """
 import json
 import re
 import sys
-from datetime import date
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, time, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 POSTS = Path(__file__).resolve().parent.parent / "posts"
+SITE = "https://schorndorfer.github.io/wkthompson"
+FEED_TITLE = "Animans Sapiens"
+FEED_DESCRIPTION = "Blog posts by Will Thompson"
+ATOM = "http://www.w3.org/2005/Atom"
 SPEC = {
     "name": "Blog",
     "directives": [{"name": "blog-posts", "doc": "List blog posts, newest first."}],
@@ -43,14 +52,57 @@ def card(path, meta):
     return {"type": "card", "url": f"/posts/{path.name}", "children": children}
 
 
-def listing():
+def load_posts():
     posts = [(path, frontmatter(path)) for path in POSTS.glob("*.md")]
-    posts.sort(key=lambda post: (post[1]["date"], post[0].name), reverse=True)
-    return [card(*post) for post in posts]
+    return sorted(posts, key=lambda post: (post[1]["date"], post[0].name), reverse=True)
+
+
+def listing():
+    return [card(*post) for post in load_posts()]
+
+
+def write_feed(html_dir):
+    """Write feed.xml, taking each post's address from MyST's build output."""
+    pages = [json.loads(p.read_text(encoding="utf-8")) for p in html_dir.glob("*.json")]
+    slugs = {page["location"]: page["slug"] for page in pages if page.get("location")}
+
+    ET.register_namespace("atom", ATOM)
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    for tag, value in [
+        ("title", FEED_TITLE),
+        ("link", f"{SITE}/blog/"),
+        ("description", FEED_DESCRIPTION),
+        ("language", "en"),
+    ]:
+        ET.SubElement(channel, tag).text = value
+    ET.SubElement(
+        channel,
+        f"{{{ATOM}}}link",
+        href=f"{SITE}/feed.xml",
+        rel="self",
+        type="application/rss+xml",
+    )
+    for path, meta in load_posts():
+        url = f"{SITE}/{slugs[f'/posts/{path.name}']}/"
+        published = datetime.combine(meta["date"], time(12), timezone.utc)
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = meta["title"]
+        ET.SubElement(item, "link").text = url
+        ET.SubElement(item, "guid").text = url
+        ET.SubElement(item, "pubDate").text = format_datetime(published)
+        if "description" in meta:
+            ET.SubElement(item, "description").text = meta["description"]
+    ET.indent(rss)
+    ET.ElementTree(rss).write(
+        html_dir / "feed.xml", encoding="utf-8", xml_declaration=True
+    )
 
 
 if __name__ == "__main__":
-    if "--directive" in sys.argv:
+    if "--feed" in sys.argv:
+        write_feed(Path(sys.argv[sys.argv.index("--feed") + 1]))
+    elif "--directive" in sys.argv:
         json.load(sys.stdin)
         print(json.dumps(listing()))
     else:
