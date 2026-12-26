@@ -2,7 +2,7 @@
 version: 1
 project:
   id: f857b9dd-e69f-4dd1-aa60-387e56793370
-  title: "Notes"
+  title: "Common Ground"
   description: "Projects and notes"
   authors: [Will Thompson]
   github: https://github.com/schorndorfer/wkthompson
@@ -35,9 +35,8 @@ site:
   #   - title: External page
   #     url: /external-resource
   options:
-    # favicon: favicon.ico
+    favicon: images/favicon.png
     # logo: ./images/shoebill-stork.jpg
-    # logo_dark: ./images/octopus.jpg
-    logo_text: "Animans Sapiens"
+    logo_text: "Common Ground"
     style: ./public/my-style.css
 

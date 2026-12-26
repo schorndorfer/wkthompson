@@ -1,4 +1,4 @@
-# Notes
+# Common Ground
 
 Source for <https://schorndorfer.github.io/wkthompson/>, built with [MyST](https://mystmd.org). Pushing to `main` deploys it.
 
