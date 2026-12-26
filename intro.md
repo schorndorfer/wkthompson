@@ -4,7 +4,7 @@
 :label: fig:common-ground
 :class: hero
 :align: center
-:alt: Two faces in profile looking at each other; the space between them forms a cup of coffee
+:alt: A person and a robot face each other in profile; the space between them forms a cup of coffee
 :::
 
 In linguistics, common ground is what the people in a conversation take themselves to share.
