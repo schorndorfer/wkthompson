@@ -9,7 +9,7 @@ Coffee is the seed of a fruit. Every processing method strips away the layers ar
 
 **[Open the illustrated explainer →](https://wkthompson.com/explainers/coffee-cherry-processing/)**
 
-```{image} ../images/coffee-cherry.png
+```{image} ../../images/coffee-cherry.png
 :alt: Cutaway of a coffee cherry showing skin, pulp, mucilage, parchment, silverskin and bean
 ```
 
