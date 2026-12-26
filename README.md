@@ -14,4 +14,4 @@ description: One line shown on the blog page.
 ---
 ```
 
-The blog page lists it automatically, newest first. Put standalone HTML pages in `static/explainers/<name>/index.html` and link to them from a post.
+The blog page lists it automatically, newest first, and it joins the RSS feed at `/feed.xml`. Put standalone HTML pages in `static/explainers/<name>/index.html` and link to them from a post.
