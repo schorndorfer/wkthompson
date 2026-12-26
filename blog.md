@@ -2,7 +2,7 @@
 title: Blog
 ---
 
-[Subscribe by RSS](https://schorndorfer.github.io/wkthompson/feed.xml)
+[Subscribe by RSS](https://wkthompson.com/feed.xml)
 
 :::{blog-posts}
 :::
