@@ -16,7 +16,7 @@ from email.utils import format_datetime
 from pathlib import Path
 
 POSTS = Path(__file__).resolve().parent.parent / "posts"
-SITE = "https://schorndorfer.github.io/wkthompson"
+SITE = "https://wkthompson.com"
 FEED_TITLE = "Common Ground"
 FEED_DESCRIPTION = "Blog posts by Will Thompson"
 ATOM = "http://www.w3.org/2005/Atom"

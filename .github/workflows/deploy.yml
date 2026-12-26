@@ -8,8 +8,8 @@ on:
   pull_request:
     branches: [main]
 env:
-  # Path the site is served from, including CSS & JS assets
-  BASE_URL: /${{ github.event.repository.name }}
+  # Served from the root of wkthompson.com (set in the repo's Pages settings)
+  BASE_URL: ''
   # Update deliberately: https://github.com/jupyter-book/mystmd/releases
   MYSTMD_VERSION: 1.15.0
 

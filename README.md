@@ -1,6 +1,6 @@
 # Common Ground
 
-Source for <https://schorndorfer.github.io/wkthompson/>, built with [MyST](https://mystmd.org). Pushing to `main` deploys it.
+Source for <https://wkthompson.com/>, built with [MyST](https://mystmd.org). Pushing to `main` deploys it.
 
 ## Add a blog post
 
