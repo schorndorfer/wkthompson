@@ -2,9 +2,9 @@
 title: Blog
 ---
 
-I write these posts myself. I may use AI for fact checking, spell checking and advice. For pieces written with or by AI, see the [Explainers](./explainers.md).
+Blog posts are written my myself, though I may use AI for fact checking and editorial suggestions. The [Explainers](./explainers.md) will be authored by myself, by AI, or by a combination of both. I'll make sure to give credit where credit is due. I'm not using them to claim expertise, but to gain knowledge and understanding.
 
-[Subscribe by RSS](https://wkthompson.com/feed.xml)
+[Subscribe to blog posts by RSS](https://wkthompson.com/feed.xml)
 
 :::{blog-posts}
 :::
