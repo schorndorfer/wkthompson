@@ -16,19 +16,16 @@ project:
       children:
         - pattern: posts/*.md
     - file: about-me.md
-    - file: ellipsis.md
-    - file: lean-math.md
-    - file: information-extraction.md
+    # Drafts, not published until they are listed here:
+    #   ellipsis.md, lean-math.md, entity-linking.md, information-extraction.md,
+    #   information-extraction/{radextract,evaluation,text-chunking,fine-tuning,
+    #   deployment,vector-stores}.md
+    - title: Clinical Information Extraction
       children:
         - file: information-extraction/radgraph.md
-        - file: information-extraction/radextract.md
-        - file: information-extraction/evaluation.md
-        - file: information-extraction/text-chunking.md
         - file: information-extraction/prompt-optimization.md
         - file: information-extraction/knowledge-graphs.md
-        - file: information-extraction/enitty-linking.md
-        - file: information-extraction/fine-tuning.md
-        - file: information-extraction/deployment.md
+        - file: information-extraction/entity-linking.md
 
     
 site:

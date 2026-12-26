@@ -1,6 +1,6 @@
 # Entity Linking
 
-## Introdution
+## Introduction
 
 ## ICD10-CM
 
@@ -12,10 +12,10 @@
 ### Approach: Prompt Optimization with DSPy and GEPA
 
 
-### Approach: Develp Pytorch Model for ICD10-CM Entity Linking
+### Approach: Develop Pytorch Model for ICD10-CM Entity Linking
 
 
-### Approach3: RAG with Knowledge Graphs
+### Approach 3: RAG with Knowledge Graphs
 
 #### Creating a Knowledge Graph
 
