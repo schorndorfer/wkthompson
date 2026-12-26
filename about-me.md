@@ -6,7 +6,9 @@ I studied linguistics at the University of Chicago, then at the University of Br
 
 Along the way I worked as a researcher at Motorola Labs, where I became a co-inventor on eight patents. After the Ph.D. I joined Northwestern's Feinberg School of Medicine and found the problem I keep coming back to: clinical notes. They hold much of what is known about a patient, in language written quickly by one expert for another, and getting reliable information out of them is hard in interesting ways.
 
-I've also spent time in advertising technology, at Conversant, and helping faculty and graduate students with research computing at Northwestern's Kellogg School of Management. Then I came back to clinical language, at IMO Health, now with large language models in the toolbox.
+I've also spent time in advertising technology, at Conversant, and helping faculty and graduate students with research computing at Northwestern's Kellogg School of Management. Then I went back to clinical language at IMO Health, by then with large language models in the toolbox.
+
+Now I'm at Feinberg again, as a Senior Clinical Research Associate. I work as part of the Northwestern University Clinical and Translational Sciences Institute ([NUCATS](https://www.nucats.northwestern.edu/)) and the Institute for Artificial Intelligence in Medicine ([I.AIM](https://www.feinberg.northwestern.edu/sites/artificial-intelligence/)).
 
 This site is where I keep notes on that work, and on whatever else catches my attention. Lately that includes coffee.
 
